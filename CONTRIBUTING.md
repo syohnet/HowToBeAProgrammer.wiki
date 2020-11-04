@@ -6,8 +6,8 @@
   - [OpenSource Guide(한글 번역본)](http://opensource.guide/ko/)
 
 ## contribution 기여받는 것들
-- 영한 번역 
-- 번역본 교정
+- [영한 번역](https://github.com/ohahohah/HowToBeAProgrammer/wiki/CONTRIBUTING#%EB%B2%88%EC%97%AD-%EC%A7%84%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C) 
+- [번역본 교정]()
 - 기타 개선을 위한 자유로운 제안 
 
 ## 번역 진행 가이드
