@@ -1,6 +1,5 @@
-번역 프로젝트에 기여해주셔서 감사합니다.:tada:  
-전체 article 이 모두 번역된 후에, 원 repository 에 PR 하여 반영됩니다.  
-참고. [braydie/HowToBeAProgrammer - Translations of the Guide ](https://github.com/braydie/HowToBeAProgrammer/issues/45)
+번역 프로젝트에 기여해주셔서 감사합니다.:tada: 번역 프로젝트 기여자들은 [행동규약](https://github.com/ohahohah/HowToBeAProgrammer/wiki/Code-of-Conduct)을 지킵니다.  
+전체 article 이 모두 한글로 번역된 후에, [원문(영문) repository](https://github.com/braydie/HowToBeAProgrammer/) 에 PR 하여 반영됩니다.  (참고. [braydie/HowToBeAProgrammer - Translations of the Guide ](https://github.com/braydie/HowToBeAProgrammer/issues/45))
 
 - 첫 Contribution 이라면, 아래 아티클을 읽어보세요. 본 가이드에서는 Git 사용 세부 내용을 포함하고 있지 않습니다. 
   - [First Contribution 첫 기여 (한글 번역본)](https://github.com/firstcontributions/first-contributions/blob/master/translations/README.ko.md)
