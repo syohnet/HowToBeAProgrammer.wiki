@@ -17,7 +17,7 @@
      - 만약 내가 번역하려고 하는 article 이 등록되어 있다면, `예상완료일자`가 지났는지 확인해주세요. 예상완료일자가 지났다면, 이슈할당자(Assignee)에게 comment로 작업 중인지 물어봐주세요. 작업 중이 아니라면 같은 제목으로 새롭게 이슈를 생성하시면 됩니다.
      - 작업 중이 아닌 이슈는 maintainer가 close합니다.
    - Translation issue template 을 선택해, 가이드에 맞게 적어주세요. 
-3. [wiki Glossary 용어집](https://github.com/ohahohah/HowToBeAProgrammer/wiki/Glossary)을 참고하여 작업을 진행합니다. 번역 article 은 `kr/` 폴더 아래에 위치하여야 합니다.
+3. [Glossary 용어집](https://github.com/ohahohah/HowToBeAProgrammer/wiki/Glossary)을 참고하여 작업을 진행합니다. 번역 article 은 `kr/` 폴더 아래에 위치하여야 합니다.
 4. `Kr` branch 에 PR 합니다. 
 5. PR 리뷰에 맞게 작업 내용을 수정합니다. 
 6. PR 반영 완료 
