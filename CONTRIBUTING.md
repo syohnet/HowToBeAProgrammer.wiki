@@ -5,6 +5,10 @@
   - [First Contribution 첫 기여 (한글 번역본)](https://github.com/firstcontributions/first-contributions/blob/master/translations/README.ko.md)
   - [OpenSource Guide(한글 번역본)](http://opensource.guide/ko/)
 
+## contribution 기여받는 것들
+- 영한 번역 
+- 번역본 교정
+- 기타 개선을 위한 자유로운 제안 
 
 ## 번역 진행 가이드
 1. 저장소(Repository) Fork 합니다.
